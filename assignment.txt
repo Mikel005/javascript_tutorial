@@ -1,0 +1,174 @@
+
+1. What is JavaScript?
+
+JavaScript is a high-level programming language used to create interactive and dynamic websites and web applications. It allows websites to respond to user actions, perform calculations, validate forms, and update content without reloading the page.
+
+2\. Who created JavaScript, and when was it created?
+
+JavaScript was created by Brendan Eich in 1995 while he was working at Netscape. The first version was developed in just 10 days.
+
+3\. What is the difference between HTML, CSS, and JavaScript?
+
+* HTML: Defines the structure and content of a webpage.
+
+* CSS: Controls the appearance, colours, styling, and layout of a webpage.
+
+* JavaScript: Adds functionality, behaviour, and interactivity to a webpage.
+
+4\. Name three real-world applications that use JavaScript.
+
+* Gmail.
+
+* Google Maps.
+
+* Facebook.
+
+5\. What is the purpose of a JavaScript engine?
+
+A JavaScript engine is a component of a web browser responsible for reading, processing, and executing JavaScript code.
+
+6\. Why is it recommended to use external JavaScript files?
+
+External JavaScript files help keep code organised and easier to maintain. They also separate HTML, CSS, and JavaScript, making projects easier to manage and debug.
+
+7\. Can JavaScript run in all modern web browsers?
+
+Yes. JavaScript is supported by all modern web browsers, including Google Chrome, Mozilla Firefox, Microsoft Edge, Safari, and Opera.
+
+8\. What is ECMAScript?
+
+ECMAScript is the official standard that defines how JavaScript should work. It ensures consistency in JavaScript implementation across different browsers and environments.
+
+9\. Why is JavaScript considered an important programming language?
+
+JavaScript is important because it makes websites interactive and dynamic. It is widely used in web development, mobile applications, desktop applications, games, and server-side development. It is also supported by modern browsers and has a large developer community.
+
+10\. Name five things you can build using JavaScript.
+
+* Portfolio websites.
+
+* Online shopping applications.
+
+* School management systems.
+
+* Chat applications.
+
+* Mobile applications.
+
+CHAPTER 2 – Printing to the Console
+
+1\. What is the browser Console?
+
+The browser Console is a built-in developer tool that allows programmers to display messages, test JavaScript code, inspect variables, view errors, and debug applications.
+
+2\. How do you open the Console in Google Chrome?
+
+You can open the Console using either of these keyboard shortcuts:
+
+* Press `F12`.
+
+* Press `Ctrl + Shift + I`, then select the Console tab.
+
+3\. What is the purpose of console.log()?
+
+`console.log()` is used to display messages, values, variables, and mathematical expressions in the browser's developer Console.
+
+
+4\. Can console.log() display variables?
+
+Yes. `console.log()` can display variables and their stored values.
+
+
+5\. What is the difference between console.log() and console.error()?
+
+* `console.log()` displays ordinary messages and information in the Console.
+
+* `console.error()` displays error messages, making problems easier to identify during debugging.
+
+6\. When would you use console.warn()?
+
+`console.warn()` is used to display warning messages when something requires attention but is not necessarily an error.
+
+
+7\. What does console.table() do?
+
+`console.table()` displays arrays or objects in a structured table with rows and columns, making information easier to read and understand.
+
+
+8\. Why is the Console useful for developers?
+
+The Console is useful because it helps developers:
+
+* Test JavaScript programs.
+
+* Check variable values.
+
+* Display program output.
+
+* Identify errors.
+
+* Debug applications.
+
+* Verify mathematical calculations.
+
+9\. Why should unnecessary console.log() statements be removed before deployment?
+
+Unnecessary `console.log()` statements should be removed before deployment to keep the production Console clean, avoid exposing unnecessary debugging information, and maintain professional code quality.
+
+10\. Does information printed to the Console appear on the webpage?
+
+No. Information printed using `console.log()` appears in the browser's developer Console, not directly on the webpage. To display information to visitors, JavaScript must interact with the webpage using HTML and DOM manipulation.
+
+CHAPTER 3 – Alert, Prompt, and Confirm
+
+1\. What is a dialog box?
+
+A dialog box is a small pop-up window created by a web browser to communicate with users. It can display information, request user input, or ask users to confirm an action.
+
+2\. What does alert() do?
+
+`alert()` displays a message in a pop-up window and waits for the user to click OK before continuing.
+
+
+3\. What is the purpose of prompt()?
+
+`prompt()` is used to ask users to enter information. It displays a pop-up window containing a message and an input field.
+
+4\. What value does confirm() return when the user clicks OK?
+
+It returns `true`.
+
+5\. What value does confirm() return when the user clicks Cancel?
+
+It returns `false`.
+
+6\. Why does prompt() usually require conversion before calculations?
+
+This is because `prompt()` returns user input as a string (text), even when the user enters a number.
+
+To perform mathematical calculations correctly, the string must be converted into a number using `Number()`.
+
+
+7\. What happens if the user clicks Cancel in a prompt() dialog?
+
+If the user clicks Cancel, `prompt()` returns `null`, meaning no input was provided.
+
+
+8\. When should you use confirm()?
+
+`confirm()` should be used when you want users to approve or cancel an important action before it happens.
+
+
+9\. What is the advantage of using template literals in dialog messages?
+
+Template literals make it easier to insert variables and expressions into strings. They improve code readability and reduce the need for string concatenation using the `+` operator.
+
+
+10\. Name the three built-in JavaScript dialog box functions.
+
+* `alert()` – Displays a message to the user.
+
+* `prompt()` – Requests information from the user.
+
+* `confirm()` – Asks the user to confirm or cancel an action.
+
