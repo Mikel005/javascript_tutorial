@@ -130,3 +130,30 @@ console.log(sentence.replace(`fox`, `cat`));
 let sentence2 = `I like cats.`;
 //console.log(sentence2.replaceAll(`I like cats`, `dogs`));
 console.log(sentence2.replaceAll(`dogs`));
+
+
+const user = "Alice";
+const items = 5;
+const item = 75;
+const message2 = `hello, ${user}! You have ${items} items. The total cost is $${item}.`;
+console.log(message2);
+
+// trim
+let text = "   Hello, World!   ";
+let trimmedText = text.trim();
+console.log(trimmedText); // "Hello, World!"
+
+// split
+let fruits = "apple, banana, cherry";
+let fruitArray = fruits.split(", ");
+console.log(fruitArray); // ["apple", "banana", "cherry"]
+
+// toUpperCase and toLowerCase
+let lowerCaseText = "hello";
+let upperCaseText = lowerCaseText.toUpperCase();
+console.log(upperCaseText); // "HELLO"
+
+// charAt
+let str = "Hello";
+let char = str.charAt(1);
+console.log(char); // "e"
