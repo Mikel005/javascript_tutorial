@@ -26,3 +26,18 @@ console.log(otp); // generates a random 6-digit OTP
 
 
 let num1 = Number
+
+
+
+// math.pi
+console.log(Math.PI); // 3.141592653589793
+
+// math.sqrt
+const squareRoot = Math.sqrt(16);
+console.log(squareRoot); // 4
+
+// math.pow
+const powerResult = Math.pow(2, 3);
+console.log(powerResult); // 8
+
+// math.abs
