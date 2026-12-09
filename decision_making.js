@@ -28,3 +28,17 @@ if (grade >= 90){
 else{
     console.log(`fail`)
 }
+
+
+
+let balance = 5000;
+// let balance = 3000;
+let amount = Number(prompt(`enter amount to withdraw:`));
+
+if (amount <= balance){
+    // console.log(`Withdrawal successful`);
+    alert(`Withdrawal successful`);
+} else {
+    alert(`Insufficient funds`);
+}
+
