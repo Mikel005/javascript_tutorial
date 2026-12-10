@@ -31,16 +31,16 @@ else{
 
 
 
-let balance = 5000;
-// let balance = 3000;
-let amount = Number(prompt(`enter amount to withdraw:`));
+// let balance = 5000;
+// let amount = 3000;
+// //let amount = Number(prompt(`enter amount to withdraw:`));
 
-if (amount <= balance){
-    // console.log(`Withdrawal successful`);
-    alert(`Withdrawal successful`);
-} else {
-    alert(`Insufficient funds`);
-}
+// if (amount <= balance){
+//     // console.log(`Withdrawal successful`);
+//     alert(`Withdrawal successful`);
+// } else {
+//     alert(`Insufficient funds`);
+// }
 
 // switch statement
 
@@ -76,3 +76,51 @@ switch (day) {
 
 console.log(`The day is: ${dayName}`); // Output: The day is: Wednesday
 
+
+let phone = "s 24";
+
+switch (phone) {
+    case "15 pro max":
+    case "14 pro max":
+    case "13 pro max":
+        console.log(`brand apple`);
+        break;
+    case "Fold 6":
+    case "flip 6":
+    case "s 24":
+        console.log(`brand samsung`);
+        break;
+    case "infinix":
+    case "tecno":
+        console.log(`brand itel`); 
+        break;
+}   // 
+
+
+let passmark;
+let mark =75;
+switch(true){
+    case mark >= 80:
+        passmark = "A"
+        console.log("Grade is" + passmark);
+        break;
+    case mark >= 70:
+        passmark = "B"
+        console.log("Grade is" + passmark);
+        break;
+    case mark >= 60:
+        passmark = "C"
+        console.log("Grade is" + passmark);
+        break;
+    case mark >= 50:
+        passmark = "D"
+        console.log("Grade is" + passmark);
+        break;
+    case mark >= 40:
+        passmark = "E"
+        console.log("Grade is" + passmark);
+        break;
+    default:
+        passmark = "F";
+        console.log("Grade is " + passmark);
+}
