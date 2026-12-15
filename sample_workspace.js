@@ -5,8 +5,22 @@
 // greet(undefined,`sunny`);
 
 
-function greet(){
-    let myString="good morning"
-}
+// function greet(){
+//     let myString="good morning"
+// }
 
-greet();
+// greet();
+
+
+
+let color=["red","green","blue","yellow"]
+color[1]="black"
+
+
+let fruits=["apple","banana","mango"]
+console.log(fruits[1]) // Output: banana
+console.log(fruits.length) // Output: 3
+
+let fruits2=["apple","banana","mango"]
+let lastFruit=fruits2[fruits2.length-1]
+console.log(lastFruit) // Output: mango
