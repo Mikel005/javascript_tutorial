@@ -42,6 +42,6 @@ console.log(Object.hasOwnProperty(student,"country")); // false, inherited prope
 
 
 let emptyObject = {};
-console.log(object.keys(emptyObject).length === 0); // true
+console.log(Object.keys(emptyObject).length === 0); // true
 
 
