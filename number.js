@@ -41,3 +41,4 @@ const powerResult = Math.pow(2, 3);
 console.log(powerResult); // 8
 
 // math.abs
+
