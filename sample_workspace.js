@@ -5,12 +5,6 @@
 // greet(undefined,`sunny`);
 
 
-// function greet(){
-//     let myString="good morning"
-// }
-
-// greet();
-
 
 
 let color=["red","green","blue","yellow"]
