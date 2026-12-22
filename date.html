@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Age Calculator</title>
+  <style>
+    body { font-family: sans-serif; max-width: 360px; margin: 40px auto; padding: 0 16px; }
+    input, button { width: 100%; box-sizing: border-box; padding: 10px; margin-top: 8px; font-size: 1rem; }
+    #result { margin-top: 16px; font-size: 1.2rem; }
+  </style>
+</head>
+<body>
+  <h1>Age Calculator</h1>
+  <label for="dob">Date of birth</label>
+  <input type="date" id="dob">
+  <button id="btn">Show my age</button>
+  <p id="result" aria-live="polite"></p>
+
+  <script>
+    // The date n months after birth. If that month is too short
+    // (e.g. 31 January + 1 month), use its last day.
+    function addMonths(birth, n) {
+      const year = birth.getFullYear();
+      const month = birth.getMonth() + n;
+      const lastDay = new Date(year, month + 1, 0).getDate();
+      return new Date(year, month, Math.min(birth.getDate(), lastDay));
+    }
+
+    function calculateAge(birth, today) {
+      // Count the completed months
+      let months = (today.getFullYear() - birth.getFullYear()) * 12
+                 + (today.getMonth() - birth.getMonth());
+      if (addMonths(birth, months) > today) months--;
+
+      // Days left over after the last completed month
+      const days = Math.round((today - addMonths(birth, months)) / 86400000);
+
+      return { years: Math.floor(months / 12), months: months % 12, days };
+    }
+
+    function plural(n, word) {
+      return `${n} ${word}${n === 1 ? "" : "s"}`;
+    }
+
+    document.getElementById("btn").addEventListener("click", () => {
+      const value = document.getElementById("dob").value; // "YYYY-MM-DD"
+      const result = document.getElementById("result");
+
+      if (!value) {
+        result.textContent = "Please enter your date of birth.";
+        return;
+      }
+
+      // Build the date in local time
+      const [y, m, d] = value.split("-").map(Number);
+      const birth = new Date(y, m - 1, d);
+
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+
+      if (y < 1900 || birth > today) {
+        result.textContent = "Please enter a valid date of birth.";
+        return;
+      }
+
+      const age = calculateAge(birth, today);
+      result.textContent = `You are ${plural(age.years, "year")}, ${plural(age.months, "month")} and ${plural(age.days, "day")} old.`;
+    });
+  </script>
+</body>
+</html>
